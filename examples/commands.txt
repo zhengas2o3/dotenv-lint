@@ -1,0 +1,7 @@
+# Example commands (run from the project root)
+python3 -m dotenv_lint check examples/sample.env
+python3 -m dotenv_lint check --template examples/sample.env.example examples/sample.env
+python3 -m dotenv_lint check --strict examples/sample.env
+python3 -m dotenv_lint check --json examples/broken.env
+python3 -m dotenv_lint compare examples/sample.env.example examples/sample.env
+python3 -m dotenv_lint compare --json examples/sample.env.example examples/broken.env
